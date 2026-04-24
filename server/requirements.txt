@@ -1,0 +1,4 @@
+protobuf
+aio-pika
+python-dotenv
+typing-extensions
